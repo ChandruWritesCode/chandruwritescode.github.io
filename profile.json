@@ -1,0 +1,52 @@
+{
+  "name": "Chandragouda M K",
+  "nickname": "Chandru",
+  "role": "Flutter developer",
+  "education": "CSE at IIIT Kottayam",
+  "status": "Open to internships",
+  "bio": "I build mobile apps with Flutter and explore backend development with FastAPI. When I’m away from Android Studio, I’m usually solving competitive programming problems or tweaking my Fedora desktop.",
+  "projects": [
+    {
+      "name": "Elephant",
+      "stack": "Flutter · Dart · WebSockets",
+      "description": "I worked on the Flutter frontend for an open-source messaging app, connecting chat screens to a Go backend for real-time conversations."
+    },
+    {
+      "name": "IIITK Events",
+      "stack": "Flutter · Firebase · Provider",
+      "description": "A campus app that brings event announcements and details together for students at IIIT Kottayam."
+    },
+    {
+      "name": "Movie Explorer",
+      "stack": "Flutter · TMDB API · Provider",
+      "description": "Search for films, watch trailers and keep a personal list of movies and ratings. Debounced search and image caching keep browsing responsive."
+    },
+    {
+      "name": "RankForge",
+      "stack": "Python · FastAPI · HTTPX",
+      "description": "A work in progress that brings competitive programming profiles together. The first integration fetches Codeforces ratings and handles timeouts and missing profiles."
+    }
+  ],
+  "skills": [
+    "Flutter",
+    "Dart",
+    "Java",
+    "C++",
+    "Python",
+    "FastAPI",
+    "Firebase",
+    "Git",
+    "Fedora",
+    "Hyprland"
+  ],
+  "achievements": [
+    "2nd place · GDG college hackathon",
+    "98.01 percentile · JEE Main 2025"
+  ],
+  "links": {
+    "GitHub": "https://github.com/ChandruWritesCode",
+    "LinkedIn": "https://www.linkedin.com/in/chandragouda-karegoudra-096414373/",
+    "Codeforces": "https://codeforces.com/profile/Chandru_B.tech_CSE",
+    "LeetCode": "https://leetcode.com/u/Ab0rqwF1xY/"
+  }
+}
