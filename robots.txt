@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chandruwritescode.github.io/sitemap.xml
