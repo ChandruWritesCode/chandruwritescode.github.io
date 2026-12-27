@@ -1,6 +1,6 @@
 // Pages also serves unrelated projects at this origin. Only handle our shell.
 const prefix = "chandru-os-shell-";
-const version = prefix + "51c08fe5f9c76e4f";
+const version = prefix + "62f5c667fe00c0e2";
 const assets = [
   "/",
   "/manifest.webmanifest",
